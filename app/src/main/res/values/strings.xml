@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Whack-a-Mole</string>
+    <string name="play_game">Play Game</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="submit">Submit</string>
+    <string name="empty_leaderboard">No scores yet. Play a game to get on the leaderboard!</string>
+</resources>

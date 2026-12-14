@@ -1,0 +1,34 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:paddingStart="18dp"
+    android:paddingEnd="18dp"
+    android:paddingBottom="24dp">
+
+    <ImageView
+        android:id="@+id/iv_main_banner"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/app_name"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/img_wackamole_banner" />
+
+    <Button
+        android:id="@+id/btn_play"
+        style="@style/GameButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="38dp"
+        android:text="@string/play_game" />
+
+    <Button
+        android:id="@+id/btn_leaderboard"
+        style="@style/GameButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/leaderboard" />
+</LinearLayout>
